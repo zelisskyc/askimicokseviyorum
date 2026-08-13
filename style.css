@@ -1,0 +1,437 @@
+/* =========================================
+   GENEL AYARLAR
+   ========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+
+    margin: 0;
+
+    background-color: #111;
+
+    color: white;
+
+    font-family: Arial, sans-serif;
+
+    min-height: 100vh;
+
+}
+
+
+/* =========================================
+   GİRİŞ EKRANI
+   ========================================= */
+
+.ana-ekran {
+
+    text-align: center;
+
+    margin-top: 45px;
+
+    padding: 20px;
+
+}
+
+
+.spiderman-giris {
+
+    width: 360px;
+
+    max-width: 80vw;
+
+    max-height: 420px;
+
+    object-fit: contain;
+
+    display: block;
+
+    margin: 0 auto 15px auto;
+
+    filter:
+        drop-shadow(0 10px 20px rgba(120, 80, 200, 0.35));
+
+    transition: 0.3s;
+
+}
+
+
+.spiderman-giris:hover {
+
+    transform:
+        scale(1.03)
+        rotate(-1deg);
+
+}
+
+
+.ana-ekran h1 {
+
+    font-size: 45px;
+
+    margin: 10px 0 15px 0;
+
+}
+
+
+.ana-ekran p {
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+}
+
+
+/* =========================================
+   BUTONLAR
+   ========================================= */
+
+button {
+
+    background-color: #d71920;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 10px;
+
+    padding: 14px 22px;
+
+    margin: 8px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+}
+
+
+button:hover {
+
+    transform: scale(1.05);
+
+    background-color: #b51218;
+
+}
+
+
+button:active {
+
+    transform: scale(0.97);
+
+}
+
+
+/* =========================================
+   GİZLİ BÖLÜMLER
+   ========================================= */
+
+.hidden {
+
+    display: none !important;
+
+}
+
+
+/* =========================================
+   ANA MENÜ
+   ========================================= */
+
+#menu {
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+    max-width: 1000px;
+
+    margin: auto;
+
+}
+
+
+#menu > h2 {
+
+    font-size: 32px;
+
+    margin-bottom: 10px;
+
+}
+
+
+#menu > p {
+
+    font-size: 18px;
+
+}
+
+
+/* =========================================
+   MENÜ BUTONLARI
+   ========================================= */
+
+.menu-butonlari {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    margin-top: 30px;
+
+}
+
+
+.menu-butonlari button {
+
+    min-width: 190px;
+
+}
+
+
+/* =========================================
+   SONUÇ ALANI
+   ========================================= */
+
+#sonuc {
+
+    margin: 35px auto 0 auto;
+
+    max-width: 850px;
+
+    font-size: 18px;
+
+    line-height: 1.6;
+
+}
+
+
+#sonuc h1 {
+
+    font-size: 32px;
+
+}
+
+
+#sonuc h2 {
+
+    font-size: 27px;
+
+}
+
+
+#sonuc hr {
+
+    border: none;
+
+    border-top: 1px solid #444;
+
+    margin: 25px 0;
+
+}
+
+
+/* =========================================
+   CEVAP BUTONLARI
+   ========================================= */
+
+#sonuc button {
+
+    margin: 7px;
+
+}
+
+
+/* =========================================
+   PROGRESS BAR
+   ========================================= */
+
+.progress {
+
+    width: 80%;
+
+    height: 15px;
+
+    background-color: #333;
+
+    border-radius: 10px;
+
+    margin: 8px auto 20px auto;
+
+    overflow: hidden;
+
+}
+
+
+.progress-bar {
+
+    height: 100%;
+
+    width: 0%;
+
+    background-color: #d71920;
+
+    border-radius: 10px;
+
+    transition: width 0.3s;
+
+}
+
+
+/* =========================================
+   ÖRÜMCEK YAKALAMA OYUNU
+   ========================================= */
+
+#oyunAlani {
+
+    position: relative;
+
+    width: 90%;
+
+    max-width: 700px;
+
+    height: 400px;
+
+    margin: 25px auto;
+
+    border: 2px solid #444;
+
+    border-radius: 15px;
+
+    background-color: #181818;
+
+    overflow: hidden;
+
+}
+
+
+#oyunHedefi {
+
+    position: absolute;
+
+    left: 50px;
+
+    top: 50px;
+
+    font-size: 45px;
+
+    cursor: pointer;
+
+    user-select: none;
+
+    transition:
+        left 0.15s,
+        top 0.15s;
+
+}
+
+
+#oyunHedefi:hover {
+
+    transform: scale(1.15);
+
+}
+
+
+/* =========================================
+   GİZLİ GÖREV
+   ========================================= */
+
+#kararAlani {
+
+    position: relative;
+
+    width: 100%;
+
+    max-width: 600px;
+
+    height: 180px;
+
+    margin: 20px auto;
+
+}
+
+
+#bjkButon {
+
+    position: relative;
+
+}
+
+
+#sevgiliButon {
+
+    position: relative;
+
+}
+
+
+/* =========================================
+   MOBİL
+   ========================================= */
+
+@media (max-width: 600px) {
+
+
+    .ana-ekran {
+
+        margin-top: 25px;
+
+    }
+
+
+    .spiderman-giris {
+
+        width: 280px;
+
+    }
+
+
+    .ana-ekran h1 {
+
+        font-size: 32px;
+
+    }
+
+
+    #menu > h2 {
+
+        font-size: 25px;
+
+    }
+
+
+    .menu-butonlari {
+
+        flex-direction: column;
+
+    }
+
+
+    .menu-butonlari button {
+
+        width: 90%;
+
+    }
+
+
+    #oyunAlani {
+
+        height: 300px;
+
+    }
+
+
+}
